@@ -1,4 +1,4 @@
-This wiki describes how to configure the setup used for simulations and experiments in the ADHERENT paper. It exploits [docker](https://www.docker.com/), [docker-compose](https://docs.docker.com/compose/) and an adaptation of the tools provided in the [development-iit](https://github.com/diegoferigo/development-iit) repo. Please follow the steps below to configure the setup and then follow the [ADHERENT scripts execution wiki](TODO) to actually reproduce the results in the paper.
+This wiki describes how to configure the setup used for simulations and experiments in the ADHERENT paper. It exploits [docker](https://www.docker.com/), [docker-compose](https://docs.docker.com/compose/) and an adaptation of the tools provided in the [development-iit](https://github.com/diegoferigo/development-iit) repo. Please follow the steps below to configure the setup and then follow the [ADHERENT scripts execution wiki](https://github.com/ami-iit/paper_viceconte_2021_ral_adherent/wiki/ADHERENT-scripts-execution) to actually reproduce the results in the paper.
 
 ## 1. Install [`docker`](https://www.docker.com/)
 
@@ -86,5 +86,5 @@ Exit the terminal within the container and run:
 docker stop adherent
 ```
 
-At this stage, you will have a stopped container, ready to be reactivated to follow the the ["ADHERENT scripts execution" wiki](TODO).
+At this stage, you will have a stopped container, ready to be reactivated to follow the the [ADHERENT scripts execution wiki](https://github.com/ami-iit/paper_viceconte_2021_ral_adherent/wiki/ADHERENT-scripts-execution).
 
