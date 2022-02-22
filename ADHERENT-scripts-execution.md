@@ -51,7 +51,7 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
     python play_retargeted_mocap.py --latest
     ```
 
-- **Visualize all the retargeted MoCap data included in our training dataset** by varying the `--dataset`, `--portion` and `--mirrored` arguments. For instance, visualize the mirrored MoCap from the portion n.2 of the dataset D2 by:
+- **Visualize all the retargeted MoCap data included in our training [dataset](https://github.com/ami-iit/paper_viceconte_2021_ral_adherent/blob/main/datasets/instructions.txt)** by varying the `--dataset`, `--portion` and `--mirrored` arguments. For instance, visualize the mirrored MoCap from the portion n.2 of the dataset D2 by:
     ```bash
     python play_retargeted_mocap.py --dataset D2 --portion 2 --mirrored
     ```
@@ -64,7 +64,7 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
 
 ## 3. Features extraction
 
-- **Etract the I/O features for the network** from one of the retargeted motions included in our training dataset by varying the `--dataset`, `--portion` and `--mirrored` arguments of the dedicated script. The features are first computed in the global frame and then transformed in the local frame to be used by the network. Use `--plot_global` or `--plot_local` if you want to **visualize the global or local features**, respectively. For instance, extract the features from the mirrored portion n.6 of the dataset D3 and visualize them globally by:
+- **Etract the I/O features for the network** from one of the retargeted motions included in our training [dataset](https://github.com/ami-iit/paper_viceconte_2021_ral_adherent/blob/main/datasets/instructions.txt) by varying the `--dataset`, `--portion` and `--mirrored` arguments of the dedicated script. The features are first computed in the global frame and then transformed in the local frame to be used by the network. Use `--plot_global` or `--plot_local` if you want to **visualize the global or local features**, respectively. For instance, extract the features from the mirrored portion n.6 of the dataset D3 and visualize them globally by:
 
     ```bash
     python features_extraction.py --dataset D3 --portion 6 --mirrored --plot_global
