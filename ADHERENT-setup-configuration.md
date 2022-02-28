@@ -26,7 +26,7 @@ docker pull ghcr.io/ami-iit/adherent-docker:latest
 <details>
 <summary>Build the image</summary>
 
-If you want instead to build the image locally, clone the repo and reach the folder with dockerfiles:
+If, instead, you prefer to build the image locally, clone the repo and reach the folder with dockerfiles:
 ```
 git clone https://github.com/ami-iit/paper_viceconte_2021_ral_adherent.git adherent
 cd adherent/dockerfiles
