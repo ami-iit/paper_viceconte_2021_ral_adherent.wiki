@@ -213,7 +213,7 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
 
 ## 8. Stop the docker container
 
-Exit all the terminals within the container and run:
+Type `exit` to exit the current terminal within the docker container and then run:
 
 ```bash
 docker stop adherent
