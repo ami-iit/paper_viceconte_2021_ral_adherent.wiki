@@ -24,7 +24,7 @@ docker pull ghcr.io/ami-iit/adherent-docker:latest
 ```
 
 <details>
-<summary>Build the image</summary>
+<summary>Alternative (not suggested)</summary>
 
 If, instead, you prefer to build the image locally, clone the repo and reach the folder with dockerfiles:
 ```
