@@ -80,7 +80,7 @@ rm datasets.zip
 
 ## 7. Stop the docker container
 
-Exit the terminal within the container and run:
+Type `exit` to exit the current terminal within the docker container and then run:
 
 ```bash
 docker stop adherent
