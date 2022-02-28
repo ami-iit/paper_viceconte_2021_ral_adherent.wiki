@@ -147,7 +147,7 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
 
     If the gazebo simulation doesn't start automatically, press Play (an error will appear on the terminal until the simulation starts).
 
-    :warning: Reduce the simulation RTF to 0.5 (or less) by setting the `Physics->real_time_units` parameter to 500 (or less), since joint velocity measurements are significantly noisy with high RTFs.
+    :warning: **Reduce the simulation RTF** to 0.5 (or less) by setting the `Physics->real_time_units` parameter to 500 (or less), since joint velocity measurements are significantly noisy with high RTFs.
 
     **Terminal 3**: 
 
