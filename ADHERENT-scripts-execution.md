@@ -12,7 +12,7 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
     docker restart adherent
     ```
 
-- For **each terminal** from which you need to access the container, run:
+- For :warning: **each terminal** from which you need to access the container, run:
     ```bash
     xhost +
     docker exec -it adherent bash
