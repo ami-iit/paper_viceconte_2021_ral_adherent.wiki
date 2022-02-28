@@ -216,5 +216,5 @@ Exit all the terminals within the container and run:
 docker stop adherent
 ```
 
-At this stage, you will have a stopped container, ready to be reactivated (Section 1 above) to follow this wiki again.
+At this stage, you will have a stopped container, ready to be reactivated (Section 1 above) to follow this wiki again. If you want instead to clean the entire setup, please follow [these steps](https://github.com/ami-iit/paper_viceconte_2021_ral_adherent/wiki/ADHERENT-setup-configuration#8-clean-the-setup).
 
