@@ -90,7 +90,7 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
     Open in the browser the link returned in the terminal by the above command and wait for the first training data to be saved (this may require some time). 
 
 
-## 5. Trajectory generation
+## 5. Interactive trajectory generation
 
 - Access the docker container from three different terminals (see Section 1 above) and run:
 
