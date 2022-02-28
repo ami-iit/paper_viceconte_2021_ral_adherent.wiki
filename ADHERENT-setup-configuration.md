@@ -86,5 +86,17 @@ Exit the terminal within the container and run:
 docker stop adherent
 ```
 
-At this stage, you will have a stopped container, ready to be reactivated to follow the the [ADHERENT scripts execution wiki](https://github.com/ami-iit/paper_viceconte_2021_ral_adherent/wiki/ADHERENT-scripts-execution).
+At this stage, you will have a stopped container, ready to be reactivated to follow the [ADHERENT scripts execution wiki](https://github.com/ami-iit/paper_viceconte_2021_ral_adherent/wiki/ADHERENT-scripts-execution).
+
+## 8. Clean the setup
+
+:warning: This step needs to be performed only if you want to remove the setup configured as above.
+
+Remove the docker container and then the docker image by:
+```bash
+docker rm adherent
+docker image rm ghcr.io/ami-iit/adherent-docker:latest
+```
+Then [uninstall docker-compose](https://docs.docker.com/compose/install/#uninstallation) and [uninstall docker](https://docs.docker.com/compose/install/#uninstallation).
+
 
