@@ -2,7 +2,7 @@ This wiki describes how to configure the setup used for simulations and experime
 
 ## 1. Install [`docker`](https://www.docker.com/)
 
-Install `docker` by following the [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/) guide. Make sure you follow also the post-installation steps in [Manage Docker as a non-root user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user) and verify that you can run `docker` commands without `sudo` by:
+Install `docker` by following the [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/) guide ([Install using the repository](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository) is suggested as installation method). Make sure you follow also the post-installation steps in [Manage Docker as a non-root user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user) and verify that you can run `docker` commands without `sudo` by:
 ```bash
 docker run hello-world
 ```
