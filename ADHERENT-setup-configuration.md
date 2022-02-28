@@ -48,7 +48,7 @@ Connect the joystick to your laptop via bluetooth or usb and make sure that it c
 ```bash
 cat /dev/input/js0
 ```
-and checking that when you press random buttons the device actually streams data (although non-ascii characters will appear on the terminal).  
+and checking that when you press random buttons the device actually streams data (although non-ascii characters will appear on the terminal). :warning: The joystick is required to be connected when executing Step 5 below.  
 
 
 <details>
