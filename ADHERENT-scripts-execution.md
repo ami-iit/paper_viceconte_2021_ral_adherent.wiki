@@ -38,10 +38,13 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
     python retargeting.py --KFWBGR
     ```
 
-- Obtain **mirrored** retargeted MoCap data while using WBGR or KFWBGR, respectively by:  
+- Obtain **mirrored** retargeted MoCap data while using WBGR by:  
 
     ```bash
     python retargeting.py --mirroring
+    ```
+    and while using KFWBGR by:
+    ```bash
     python retargeting.py --KFWBGR --mirroring
     ```
 
