@@ -92,6 +92,10 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
 
 ## 5. Interactive trajectory generation
 
+
+[VIDEO EXAMPLE](https://user-images.githubusercontent.com/41757826/156182857-8c1c9c63-b93a-473c-a593-1a7e999d218f.mp4)
+
+
 - Access the docker container from three different terminals (see Section 1 above) and run:
 
     **Terminal 1**: 
@@ -130,6 +134,8 @@ In this wiki, Section 1 needs to be performed first. From Section 2 on, each sec
     ```
 
 ## 6. Trajectory control in simulation
+
+[VIDEO EXAMPLE](https://user-images.githubusercontent.com/41757826/156183220-4a7e1a34-c19e-45c2-95c8-a84052e4bf11.mp4)
 
 - Access the docker container from four different terminals (see Section 1 above) and run:
 
